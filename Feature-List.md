@@ -4,7 +4,7 @@
 - Users can use a demo log in to try the site.
 - Users can't use certain features without logging in (like saving, reviews, liking, disliking etc...)
 - Logged in users are directed to personal-homepage. 
-- Logged out users main-homepage
+- Logged out users are directed to main-homepage
 
 # Movies
 - Movies have personal movie pages with description, 'Reviews' feature is visible (if clicked on can open a more detailed review page MAYBE), can be viewed regardless of log in status.
@@ -16,11 +16,7 @@
 - Only logged in users can personalize their collections.
 - Collection preview will be displayed on the user-homepage
 - When collection preview is click will be redirected to collections page.
-- A table of movies.
-- Table that is labeled as "viewed movies"
-- Table that is labeled as "wishlist"
-- Table that is labeled as "favorites"
-- Table that is labeled as "recommended MAYBE"
+- The collections are data-tables that are labeled as "viewed movies', 'wishlist', or 'favorites'
 
 
 # Reviews
@@ -31,3 +27,8 @@
 # Viewed Status
 - Logged in users can apply view status
 - Will be a button that can be clicked to apply
+
+# Bonus: Search Feature (if possible)
+- All users can find movies based on keywords (title, genre, and director)
+
+# narrated by morgan freeman MAYBE
