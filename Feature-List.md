@@ -7,26 +7,28 @@
 - Logged out users are directed to main-homepage
 
 # Movies
-- Movies have personal movie pages with description, 'Reviews' feature is visible (if clicked on can open a more detailed review page MAYBE), can be viewed regardless of log in status.
-- Movies can be searched by (Title, Genre, Release-date, Director, Actors, etc...)
-- Only users that are logged in can like and dislike.
+- All users can view movie pages with description, 'Reviews' feature is visible (if clicked on can open a more detailed review page MAYBE)
+- All users can search movies by (Title, Genre, Release-date, Director, Actors, etc...)
+- Logged in users can update like and dislike.
 
 
 # Collections
-- Only logged in users can personalize their collections.
-- Collection preview will be displayed on the user-homepage
-- When collection preview is click will be redirected to collections page.
+- Only logged in users can create, update, and delete their personal collections.
+- Users can view collection preview which will be displayed on the user-homepage.
+- When logged in users click the collection preview they will be redirected to collections page.
 - The collections are data-tables that are labeled as "viewed movies', 'wishlist', or 'favorites'
+- Users can read collections full-detail page.
 
 
 # Reviews
-- Logged in users can comment, review, like, and dislike
-- All users can view review section.
-- Rating system can be numeric based (and display average)
+- Logged in users can create, update, and delete comments and reviews
+- Logged in users can like and dislike movies for their own collections
+- All users can read review section
+- Users can rate movies based on a numeric system
+- All user can read the average rating
 
 # Viewed Status
-- Logged in users can apply view status
-- Will be a button that can be clicked to apply
+- Logged in users can update view status by clicking the "viewed" button.
 
 # Bonus: Search Feature (if possible)
 - All users can find movies based on keywords (title, genre, and director)
