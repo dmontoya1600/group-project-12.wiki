@@ -8,7 +8,7 @@
 
 # Movies
 - All users can view movie pages with description, 'Reviews' feature is visible (if clicked on can open a more detailed review page MAYBE)
-- All users can search movies by (Title, Genre, Release-date, Director, Actors, etc...)
+- All users can search/sort movies by (Title, Genre, Release-date, Director, Actors, etc...)
 - Logged in users can update like and dislike.
 
 
