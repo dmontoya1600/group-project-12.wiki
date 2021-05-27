@@ -8,27 +8,37 @@
 | collection_id | Integer   | FK                  |
 | review_id     | Integer   | FK                  |
 
-# Reviews 
-- id
-- rating
-- movieId
-- userId
+### Reviews
+| column name 	| data type 	| details      	|
+|-------------	|-----------	|--------------	|
+| id          	| serial    	| PK, NOT NULL 	|
+| rating      	| integer   	|              	|
+| comment     	| array     	| NOT NULL     	|
+| userId      	| serial    	| FK, NOT NULL 	|
 
-# Movies
-- id
-- title
-- genre
-- actors (array)(starring actors)
-- director
-- AverageRating
-- Description 
-- collectionId
+### Movies
+| column name | data type    | details      |
+|-------------|--------------|--------------|
+| id          | serial       | PK, Not Null |
+| title       | string       | Not Null     |
+| genre       | string       | Not Null     |
+| actors      | array        | Not Null     |
+| director    | array        | Not Null     |
+| reviews     | array        |              |
+| avg_rating  | decimal(1,2) |              |
+| description | text         | Not Null     |
+| favoritesId | serial       | FK           |
 
-# Collections
-- id
-- favoritesId
+### Collections 
+| Column Name | Data Type | Details      |
+|-------------|-----------|--------------|
+| id          | Integer   | PK, Not Null |
+| favorited   | Boolean   |              |
+| wishlist    | Array     |              |
 
-# Favorites
-- id
-- movieId
-- userId
+### Favorites
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | serial    | PK, Not Null |
+| movie_ids   | array     |              |
+| user_id     | serial    | Not Null     |
