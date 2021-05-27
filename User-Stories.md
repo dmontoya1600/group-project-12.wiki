@@ -35,38 +35,25 @@
   - When I create a movie entry I want to be able to make a description for it, review, and leave a rating on it.
     - My entries would be sent to the movie database where other users can look them up.
     - I could edit and delete my past movie entries using button interface displayed on the movie entry.
-    - I could like or dislike a movie entry using button interface displayed on the movie entry.
-    - I could leave a comment on a movie entry using a community chat feature for each movie entry.
 - As an unauthorized user, I will not be able to submit, edit, delete, like, or comment on any movie entry.
-## Searching Movie Entries
+### Searching Movie Entries
 - As an authorized user, I will be able to search the movie database.
   - The authorized user can search the database by:
      - Movie title, genre, release date, director, and actors.
 - As an unauthorized user, I will be able to have all the same search capabilities as an authorized user
-
-## Collections
+### Collections
 - As an authorized user, I will be able to add movies to my "collections" with a button interface.
   - I can add a movie entry to my favorites, watch-list, or viewed movies collections.
   - I can remove movie entry from one of my collections with button interface. 
   - I can view my collections on my user profile page.
 - As an unauthorized user, I will not have a user profile and or have the collections feature.
+### Reviews
+- As an authorized user, I can review a movie entry with comments or likes/dislikes.
+  - I could like or dislike a movie entry using button interface displayed on the movie entry.
+  - I could leave a comment on a movie entry using a community chat feature for each movie entry.
+- As an unauthorized user, I will not have access to any like/dislike or comment feature on a movie entry.
+- Both authorize and unauthorized users can view a movie entry's average rating which is displayed by a numeric rating system.
 
-    Only logged in users can create, update, and delete their personal collections.
-    Users can view collection preview which will be displayed on the user-homepage.
-    When logged in users click the collection preview they will be redirected to collections page.
-    The collections are data-tables that are labeled as "viewed movies', 'wishlist', or 'favorites'
-    Users can read collections full-detail page.
-
-Reviews
-    Logged in users can like and dislike movies for their own collections
-    All user can read the average rating
-
-Viewed Status
-
-    Logged in users can update view status by clicking the "viewed" button.
-
-Bonus: Search Feature (if possible)
-
-    All users can find movies based on keywords (title, genre, and director)
-
-narrated by morgan freeman MAYBE
+## Bonus Features 
+- All users can find movies based on keywords (title, genre, and director)
+- New users will be welcomed with a voice message narrated by Morgan Freeman
