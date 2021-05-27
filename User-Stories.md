@@ -57,3 +57,4 @@
 ## Bonus Features 
 - All users can find movies based on keywords (title, genre, and director)
 - New users will be welcomed with a voice message narrated by Morgan Freeman
+
