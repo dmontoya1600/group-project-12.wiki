@@ -4,9 +4,7 @@
 |       id      | Integer   | PK, Not Null        |
 |      email    | String    | Not Null, Unique    |
 |   username    | String    | Not Null, Unique    |
-|   movie_id    | Integer   | FK                  |
-| collection_id | Integer   | FK                  |
-| review_id     | Integer   | FK                  |
+| hashedPassword| string.   | Not Null            |
 - movie_id references movies table
 - collection_id references collections table
 - review_id references reviews table
@@ -18,8 +16,9 @@
 |-------------	|-----------	|--------------	|
 | id          	| serial    	| PK, NOT NULL 	|
 | rating      	| integer   	|              	|
-| comment     	| array     	| NOT NULL     	|
-| userId      	| serial    	| FK, NOT NULL 	|
+| comment     	| text     	| NOT NULL     	|
+| userId      	| integer    	| FK, NOT NULL 	|
+| movieId       | integer       | FK, NOT NULL  |
 - userId references Users table
 ***
 ### Movies
@@ -28,26 +27,25 @@
 | id          | serial       | PK, Not Null |
 | title       | string       | Not Null     |
 | genre       | string       | Not Null     |
-| actors      | array        | Not Null     |
-| director    | array        | Not Null     |
-| reviews     | array        |              |
-| avg_rating  | decimal(1,2) |              |
+| actors      | string       | Not Null     |
+| director    | string       | Not Null     |
+| avgRating  | decimal(2,1) |              |
 | description | text         | Not Null     |
-| favoritesId | serial       | FK           |
 - favoritesId references favorites table
 ***
 ### Collections 
 | Column Name | Data Type | Details      |
 |-------------|-----------|--------------|
 | id          | Integer   | PK, Not Null |
-| favorited   | Boolean   |              |
-| wishlist    | Array     |              |
+| name        | string    | Not Null     |
+| userId      | Integer   | Not Null     |
+
 
 ***
 ### Favorites
 | column name | data type | details      |
 |-------------|-----------|--------------|
 | id          | serial    | PK, Not Null |
-| movie_ids   | array     |              |
-| user_id     | serial    | Not Null     |
-- user_id references Users table
+| movieId    | integer   |              |
+| userId     | integer   | Not Null     |
+- userId references Users table
