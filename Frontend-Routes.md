@@ -36,11 +36,13 @@ Will display the movie entry (description, title, genre, director, and actors), 
 Will display the input field as well as the search result.
 - `GET /search`
 
-## `/collections`
-### Collections page
+## `/user/collection`
+### User Collection page
 Will display all the available collections.
-- `GET /collection/:id`
-- `GET /collections`
+- `GET /user/collection/:id`
+- `GET /user/collection`
+- `PUT /user/collection`
+
 
 
 
