@@ -43,7 +43,7 @@ Will display all the available collections.
 - `GET /user/collection`
 - `PUT /user/collection`
 
-## `/user/viewed`
+## `/movie/viewed`
 ### User Viewed movie page
 Will display all the movies the user has watched.
 - `POST /movie/:id/viewed`
