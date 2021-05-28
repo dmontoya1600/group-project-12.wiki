@@ -1,31 +1,28 @@
 # User-facing Routes
 ---
+## `/login`
 ### Log-in Page
-- /login
-  - Get /login
-    - Will display log-in page for users
+This page displays a log in form
+ - `GET /login`
+ - `POST /login`
 ---
+## `/signup`
 ### Sign Up Page
-- /signup
-  - GET /signup
-    - Will display a sign up page 
-  - POST /signup
-    - Will send form for a new user to database
+Will display a signup form.
+ - `GET /signup`
+ - `POST /signup`
+
 ---
+## `/`
 ### Landing Page
-- /
-  - GET /
-    - Will display lists of movies default sorted by genre 
+This page will display all the various collections, as well as a navigation bar with login/signup or logout buttons. Each collection has the option to be opened up and viewed to completion. Logged in users will have access to the "Personal Favorites" collection.
+ - `GET /`
 ---
+## `/user`
 ### User Profile Page
-- /user
-  - GET /user
-    - Will display the user's profile
-  - POST /user/collections
-    - Will display the user's collections (if they have any)
-  - DELETE /user/collections
-    - Will delete a movie from a collection
----
+Will display user's profile which includes their bio and their collections.
+ - `GET /user`
+ ---
 ### Movie Description Page
 - /movie/:id
   - GET /movie/:id
