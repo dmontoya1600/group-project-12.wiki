@@ -25,15 +25,11 @@ Will display user's profile which includes their bio and their collections.
  ---
 ## `/movie/:id`
 ### Movie Description Page
-Will display the movie entry (description, title, genre, director, and actors), as well as the reviews regarding the movie
+Will display the movie entry (description, title, genre, director, and actors), as well as the reviews regarding the movie which can be edited and deleted as the original poster. 
  - `GET /movie/:id`
-    - Will display the movie entry the user clicks on 
  - `POST /movie/:id/review/:id`
-    - Will post comments about a movie
  - PUT `/movie/:id/review/:id`
-    - Will edit comments about a movie
  - DELETE `/movie/:id/review/:id`
-    - Will delete comment about a movie
 
 ## `/search`
 ### Search Page
