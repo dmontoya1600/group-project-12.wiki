@@ -22,4 +22,9 @@ uninterrupted page flow feel with interactive user interface for specific featur
     - POST /movie/:id/review 
     - PUT /movie/:id/review
 ---
+### Movie viewed status
+- A logged in user can add a movie to their view page and this will display a viewed status on the movie, but if clicked again it will remove the viewed status
+  - Routes:
+    - POST /movie/:id/viewed
+    - DELETE /movie/:id/viewed
 
