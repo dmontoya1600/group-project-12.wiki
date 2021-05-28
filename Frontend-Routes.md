@@ -28,8 +28,8 @@ Will display user's profile which includes their bio and their collections.
 Will display the movie entry (description, title, genre, director, and actors), as well as the reviews regarding the movie which can be edited and deleted as the original poster. 
  - `GET /movie/:id`
  - `POST /movie/:id/review/:id`
- - PUT `/movie/:id/review/:id`
- - DELETE `/movie/:id/review/:id`
+ - `PUT /movie/:id/review/:id`
+ - `DELETE /movie/:id/review/:id`
 
 ## `/search`
 ### Search Page
