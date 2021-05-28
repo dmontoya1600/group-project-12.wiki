@@ -50,7 +50,7 @@
 | userId     | integer   | Not Null      |
 - userId references Users table
 
-### Likes
+### Viewed
 | column name | data type | details      |
 |-------------|-----------|--------------|
 | id          | serial    | PK, Not Null |
