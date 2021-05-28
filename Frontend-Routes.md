@@ -31,10 +31,10 @@ Will display the movie entry (description, title, genre, director, and actors), 
  - `PUT /movie/:id/review/:id`
  - `DELETE /movie/:id/review/:id`
 
-## `/search`
+## `/search/:searchterm`
 ### Search Page
 Will display the input field as well as the search result.
-- `GET /search`
+- `GET /search/:searchterm`
 
 ## `/user/collection`
 ### User Collection page
