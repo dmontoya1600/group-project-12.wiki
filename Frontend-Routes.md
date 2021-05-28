@@ -43,6 +43,12 @@ Will display all the available collections.
 - `GET /user/collection`
 - `PUT /user/collection`
 
+## `/user/viewed`
+### User Viewed movie page
+Will display all the movies the user has watched.
+- `GET /user/viewed/:id`
+- `DELETE /user/viewed/:id`
+
 
 
 
