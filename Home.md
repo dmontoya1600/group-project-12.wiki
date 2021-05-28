@@ -1,4 +1,4 @@
-Welcome to the group-project-12 wiki!
+### Welcome to the wiki for Good Clips! A community where movie lovers and aficionados can find new movies, store movies in user's "collections", and interact with fellow movie lovers. 
 
 ## [API Documentation](https://github.com/appacademy-starters/express-project-planning-example/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
