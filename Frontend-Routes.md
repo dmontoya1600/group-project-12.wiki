@@ -46,8 +46,8 @@ Will display all the available collections.
 ## `/user/viewed`
 ### User Viewed movie page
 Will display all the movies the user has watched.
-- `GET /user/:id/viewed`
-- `DELETE /user/:id/viewed`
+- `POST /movie/:id/viewed`
+- `DELETE /movie/:id/viewed`
 
 
 
