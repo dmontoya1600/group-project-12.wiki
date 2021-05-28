@@ -18,10 +18,10 @@ Will display a signup form.
 This page will display all the various collections, as well as a navigation bar with login/signup or logout buttons. Each collection has the option to be opened up and viewed to completion. Logged in users will have access to the "Personal Favorites" collection.
  - `GET /`
 ---
-## `/user`
+## `/user/:id`
 ### User Profile Page
 Will display user's profile which includes their bio and their collections.
- - `GET /user`
+ - `GET /user/:id`
  ---
 ## `/movie/:id`
 ### Movie Description Page
