@@ -25,15 +25,26 @@ Will display user's profile which includes their bio and their collections.
  ---
 ## `/movie/:id`
 ### Movie Description Page
-Will display the movie entry (description, 
- - GET `/movie/:id`
+Will display the movie entry (description, title, genre, director, and actors), as well as the reviews regarding the movie
+ - `GET /movie/:id`
     - Will display the movie entry the user clicks on 
- - POST `/movie/:id/review/:id`
+ - `POST /movie/:id/review/:id`
     - Will post comments about a movie
  - PUT `/movie/:id/review/:id`
     - Will edit comments about a movie
  - DELETE `/movie/:id/review/:id`
     - Will delete comment about a movie
+
+## `/search`
+### Search Page
+Will display the input field as well as the search result.
+- `GET /search`
+
+## `/collections`
+### Collections page
+Will display all the available collections.
+- `GET /collection/:id`
+- `GET /collections`
 
 
 
