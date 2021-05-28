@@ -31,7 +31,7 @@
 # Bonus Features 
 
 - Search Feature (if possible)
-- All users can find movies based on keywords (title, genre, and director)
+  - All users can find movies based on keywords (title, genre, and director)
 - Light and Dark Mode
 
 # narrated by morgan freeman MAYBE
