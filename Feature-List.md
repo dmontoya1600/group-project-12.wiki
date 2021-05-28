@@ -2,14 +2,14 @@
 # Account Creation
 - User Can sign up, log in, and log out 
 - Users can use a demo log in to try the site.
-- Users can't use certain features without logging in (like saving, reviews, liking, disliking etc...)
+- Users can't use certain features without logging in (like saving, reviews, liking, un-liking etc...)
 - Logged in users are directed to personal-homepage. 
 - Logged out users are directed to main-homepage
 
 # Movies
 - All users can view movie pages with description, 'Reviews' feature is visible (if clicked on can open a more detailed review page MAYBE)
-- All users can search/sort movies by (Title, Genre, Release-date, Director, Actors, etc...)
-- Logged in users can update like and dislike.
+- All users can search movies by (Title, Genre, Release-date, Director, Actors, etc...)
+- Logged in users can update like and un-like.
 
 
 # Collections
@@ -22,7 +22,7 @@
 
 # Reviews
 - Logged in users can create, update, and delete comments and reviews
-- Logged in users can like and dislike movies for their own collections
+- Logged in users can like or un-like movies for their own collections
 - All users can read review section
 - Users can rate movies based on a numeric system
 - All user can read the average rating
