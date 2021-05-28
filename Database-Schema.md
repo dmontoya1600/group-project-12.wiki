@@ -29,7 +29,7 @@
 | genre       | string       | Not Null     |
 | actors      | string       | Not Null     |
 | director    | string       | Not Null     |
-| avgRating  | decimal(2,1) |              |
+| avgRating  | decimal(2,1)  |              |
 | description | text         | Not Null     |
 - favoritesId references favorites table
 ***
@@ -46,6 +46,14 @@
 | column name | data type | details      |
 |-------------|-----------|--------------|
 | id          | serial    | PK, Not Null |
-| movieId    | integer   |              |
-| userId     | integer   | Not Null     |
+| movieId    | integer   |               |
+| userId     | integer   | Not Null      |
+- userId references Users table
+
+### Likes
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | serial    | PK, Not Null |
+| movieId    | integer    |              |
+| userId     | integer    | Not Null     |
 - userId references Users table
