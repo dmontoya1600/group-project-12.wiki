@@ -16,7 +16,7 @@
 ## Reviews
 | column name 	| data type 	| details      	|
 |-------------	|-----------	|--------------	|
-| id          	| serial    	| PK, NOT NULL 	|
+| id          	| integer    	| PK, NOT NULL 	|
 | rating      	| integer   	|              	|
 | comment     	| text     	| NOT NULL     	|
 | userId      	| integer    	| FK, NOT NULL 	|
@@ -26,7 +26,7 @@
 ### Movies
 | column name | data type    | details      |
 |-------------|--------------|--------------|
-| id          | serial       | PK, Not Null |
+| id          | integer       | PK, Not Null |
 | title       | string       | Not Null     |
 | genre       | string       | Not Null     |
 | actors      | string       | Not Null     |
@@ -47,15 +47,15 @@
 ### Favorites
 | column name | data type | details      |
 |-------------|-----------|--------------|
-| id          | serial    | PK, Not Null |
-| movieId    | integer   |               |
-| userId     | integer   | Not Null      |
+| id          | integer   | PK, Not Null |
+| movieId     | integer   |              |
+| userId      | integer   | Not Null     |
 - userId references Users table
 
 ### Viewed
 | column name | data type | details      |
 |-------------|-----------|--------------|
-| id          | serial    | PK, Not Null |
-| movieId    | integer    |              |
-| userId     | integer    | Not Null     |
+| id          | integer   | PK, Not Null |
+| movieId     | integer   |              |
+| userId      | integer   | Not Null     |
 - userId references Users table
