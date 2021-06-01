@@ -7,7 +7,6 @@
 | hashedPassword| String    | Not Null            |
 | firstName     | String    | Not Null            |
 | lastName      | String    | Not Null            |
-| movieId       | INteger   | Not Null
 - movie_id references movies table
 - collection_id references collections table
 - review_id references reviews table
