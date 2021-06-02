@@ -30,7 +30,7 @@
 
 # Bonus Features 
 
-- Search Feature (if possible)
+- Search Feature
   - All users can find movies based on keywords (title, genre, and director)
 - Light and Dark Mode
 
